@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_collection"
+            android:icon="@drawable/coleccion"
+            android:title="@string/menu_collection" />
+        <item
+            android:id="@+id/nav_games"
+            android:icon="@drawable/videogames_icon"
+            android:title="@string/menu_games" />
+        <item
+            android:id="@+id/nav_consoles"
+            android:icon="@drawable/consolas_controles"
+            android:title="@string/menu_consoles" />
+        <item
+            android:id="@+id/nav_coins"
+            android:title="@string/menu_coins"
+            android:icon="@drawable/monedas_icon" />
+    </group>
+
+    <item android:title="@string/menu_account">
+        <menu>
+            <item
+                android:id="@+id/nav_profile"
+                android:icon="@drawable/perfil_icon"
+                android:title="@string/menu_profile" />
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/ic_menu_logout"
+                android:title="@string/menu_logout" />
+        </menu>
+    </item>
+</menu>

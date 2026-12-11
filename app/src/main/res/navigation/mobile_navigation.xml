@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/nav_collection">
+
+    <!-- Ruta corregida para CollectionFragment -->
+    <fragment
+        android:id="@+id/nav_collection"
+        android:name="sv.edu.itca.appcoleccion.ui.collection.CollectionFragment"
+        android:label="@string/menu_collection"
+        tools:layout="@layout/fragment_collection" />
+
+    <!-- Ruta corregida para GamesFragment (asumiendo que sigue la misma estructura) -->
+    <fragment
+        android:id="@+id/nav_games"
+        android:name="sv.edu.itca.appcoleccion.ui.games.GamesFragment"
+        android:label="@string/menu_games"
+        tools:layout="@layout/fragment_games" />
+
+    <!-- Ruta corregida para ConsolesFragment -->
+    <fragment
+        android:id="@+id/nav_consoles"
+        android:name="sv.edu.itca.appcoleccion.ui.consoles.ConsolesFragment"
+        android:label="@string/menu_consoles"
+        tools:layout="@layout/fragment_consoles" />
+
+    <!-- Ruta corregida para ProfileFragment -->
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="sv.edu.itca.appcoleccion.ui.profile.ProfileFragment"
+        android:label="@string/menu_profile"
+        tools:layout="@layout/fragment_profile" />
+
+</navigation>

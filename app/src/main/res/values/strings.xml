@@ -1,0 +1,352 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Stockify</string>
+    
+    <!-- Navigation Drawer -->
+    <string name="navigation_drawer_open">Abrir menú de navegación</string>
+    <string name="navigation_drawer_close">Cerrar menú de navegación</string>
+    
+    <!-- Menu Items -->
+    <string name="menu_collection">Mi Colección</string>
+    <string name="menu_games">Videojuegos</string>
+    <string name="menu_consoles">Consolas/Controles</string>
+    <string name="menu_account">Cuenta</string>
+    <string name="menu_profile">Perfil</string>
+    <string name="menu_logout">Cerrar Sesión</string>
+    
+    <!-- Fragment Titles -->
+    <string name="collection_title">Mi Colección</string>
+    <string name="games_title">Videojuegos</string>
+    <string name="consoles_title">Consolas y Controles</string>
+    <string name="profile_title">Perfil</string>
+    
+    <!-- Profile Section -->
+    <string name="profile_picture">Foto de perfil</string>
+    <string name="profile_name">Nombre de Usuario</string>
+    <string name="preferences">Preferencias</string>
+    <string name="notifications">Notificaciones</string>
+    <string name="dark_theme">Tema oscuro</string>
+    <string name="about">Acerca de</string>
+    <string name="version">Versión</string>
+    <string name="help">Ayuda y soporte</string>
+    
+    <!-- Common -->
+    <string name="save">Guardar</string>
+    <string name="cancel1">Cancelar</string>
+    <string name="edit">Editar</string>
+    <string name="delete1">Eliminar</string>
+    <string name="add">Agregar</string>
+    <string name="search">Buscar…</string>
+    
+    <!-- Game Details -->
+    <!-- Login Validation -->
+    <string name="error_field_required">Este campo es obligatorio</string>
+    <string name="error_invalid_email">Correo electrónico inválido</string>
+    <string name="error_incorrect_credentials">Correo o contraseña incorrectos</string>
+    
+    <!-- Game Details -->
+    <string name="game_title">Título</string>
+    <string name="platform">Plataforma</string>
+    <string name="condition">Estado Físico</string>
+    <string name="functionality">Funcionalidad</string>
+    <string name="damages">Daños visibles</string>
+    <string name="complete">Completo</string>
+    <string name="missing_parts">Piezas faltantes</string>
+    <string name="edition">Edición</string>
+    <string name="purchase_price">Precio de compra</string>
+    <string name="current_value">Valor actual</string>
+    <string name="release_year">Año de lanzamiento</string>
+    <string name="genre">Género</string>
+    <string name="notes">Notas</string>
+    
+    <!-- Console/Controller Details -->
+    <string name="type">Tipo</string>
+    <string name="model">Modelo</string>
+    
+    <!-- Filter Options -->
+    <string name="filter">Filtrar</string>
+    <string name="filter_by_platform">Filtrar por plataforma</string>
+    <string name="filter_by_condition">Filtrar por estado</string>
+    <string name="filter_by_genre">Filtrar por género</string>
+    <string name="apply_filters">Aplicar filtros</string>
+    <string name="reset_filters">Restablecer filtros</string>
+    
+    <!-- Status Messages -->
+    <string name="saving">Guardando…</string>
+    <string name="saved_successfully">Guardado exitosamente</string>
+    <string name="error_occurred">Ocurrió un error</string>
+    <string name="no_internet_connection">Sin conexión a Internet</string>
+    <string name="try_again">Intentar de nuevo</string>
+    
+    <!-- Empty States -->
+    <string name="no_items">No hay elementos para mostrar</string>
+    <string name="no_games">No hay videojuegos en tu colección</string>
+    <string name="no_consoles">No hay consolas o controles en tu colección</string>
+    <string name="plataforma_desconocida2">Plataforma desconocida</string>
+    <string name="agregar_videojuego2">Agregar videojuego</string>
+    <string name="agregar_consola2">Agregar consola</string>
+    <string name="completo2">Completo</string>
+    <string name="incompleto">Incompleto</string>
+    <string name="imagen_videojuego">Imagen del videojuego</string>
+    <string name="imagen_consola">Imagen de la consola</string>
+    
+    <!-- Buttons -->
+    <string name="btn_add_game">Agregar Videojuego</string>
+    <string name="btn_add_console">Agregar Consola/Control</string>
+    <string name="btn_take_photo">Tomar Foto</string>
+    <string name="btn_choose_photo">Elegir de la galería</string>
+    
+    <!-- Dialogs -->
+    <string name="confirm_delete_title">Confirmar eliminación</string>
+    <string name="confirm_delete_message">¿Estás seguro de que deseas eliminar este elemento?</string>
+    <string name="delete">Eliminar</string>
+    <string name="cancel">Cancelar</string>
+    
+    <!-- Validation Messages -->
+    <string name="field_required">Este campo es requerido</string>
+    <string name="invalid_email">Correo electrónico no válido</string>
+    <string name="passwords_dont_match">Las contraseñas no coinciden</string>
+    
+    <!-- Login/Register -->
+    <string name="login">Iniciar Sesión</string>
+    <string name="register">Registrarse</string>
+    <string name="email">Correo electrónico</string>
+    <string name="password">Contraseña</string>
+    <string name="confirm_password">Confirmar contraseña</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="dont_have_account">¿No tienes una cuenta? Regístrate</string>
+    <string name="already_have_account">¿Ya tienes una cuenta? Inicia sesión</string>
+
+    <string name="tab_videojuego">Videojuego</string>
+    <string name="tab_consola">Consola</string>
+    <string name="guardar">Guardar</string>
+    <string name="nombre">Nombre</string>
+    <string name="plataforma">Plataforma</string>
+    <string name="estado_fisico">Estado Físico</string>
+    <string name="funcionalidad">Funcionalidad</string>
+    <string name="danos_visibles">Daños visibles</string>
+    <string name="completo">Completo</string>
+    <string name="articulos_faltantes">Artículos faltantes</string>
+    <string name="tipo_edicion">Tipo de edición</string>
+    <string name="precio_compra">Precio de compra</string>
+    <string name="valor_actual">Valor actual</string>
+    <string name="anio_lanzamiento">Año de lanzamiento</string>
+    <string name="genero">Género</string>
+    <string name="notas">Notas</string>
+    <string name="tipo">Tipo</string>
+    <string name="modelo">Modelo</string>
+    <string name="agregar_imagen">Agregar imagen</string>
+    <string name="imagenes">Imágenes</string>
+    <string name="remove_image">Eliminar imagen</string>
+    <string name="agregar_videojuego">Agregar Videojuego</string>
+    <string name="agregar_consola">Agregar Consola</string>
+    <string name="editar_articulo">Editar Artículo</string>
+    <string name="error_guardar_articulo">Error al guardar el artículo</string>
+
+    <!-- Arrays -->
+    <string-array name="estados_fisicos">
+        <item>Nuevo</item>
+        <item>Como nuevo</item>
+        <item>Usado - Excelente estado</item>
+        <item>Usado - Buen estado</item>
+        <item>Usado - Estado regular</item>
+        <item>Para piezas</item>
+    </string-array>
+
+    <string-array name="tipos_edicion">
+        <item>Estándar</item>
+        <item>Edición Especial</item>
+        <item>Edición Coleccionista</item>
+        <item>Edición Limitada</item>
+        <item>Edición Definitiva</item>
+        <item>Otra</item>
+    </string-array>
+
+    <string-array name="generos_videojuegos">
+        <item>Acción</item>
+        <item>Aventura</item>
+        <item>Rol (RPG)</item>
+        <item>Estrategia</item>
+        <item>Deportes</item>
+        <item>Carreras</item>
+        <item>Lucha</item>
+        <item>Plataformas</item>
+        <item>Shooter</item>
+        <item>Mundo Abierto</item>
+        <item>Supervivencia</item>
+        <item>Terror</item>
+        <item>Simulación</item>
+        <item>Otro</item>
+    </string-array>
+
+    <string-array name="tipos_consola">
+        <item>Consola</item>
+        <item>Control</item>
+        <item>Accesorio</item>
+        <item>VR</item>
+    </string-array>
+
+    <string name="nombref">Nombre</string>
+    <string name="plataformaf">Plataforma</string>
+    <string name="anio_lanzamientof">Año de lanzamiento</string>
+    <string name="generof">Género</string>
+    <string name="estado_fisicof">Estado físico</string>
+    <string name="tipo_edicionf">Tipo de edición</string>
+    <string name="precio_compraf">Precio de compra</string>
+    <string name="valor_actualf">Valor actual</string>
+    <string name="completof">Completo</string>
+    <string name="faltantes">Faltantes</string>
+    <string name="danos_visiblesf">Daños visibles</string>
+    <string name="notasf">Notas</string>
+    <string name="guardarf">Guardar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="nuevo_videojuego">Nuevo videojuego</string>
+    <string name="editar_videojuego">Editar videojuego</string>
+
+    <!-- Add Item Menu -->
+    <string name="add_item">Agregar artículo</string>
+    <string name="item_added_successfully">Artículo agregado exitosamente</string>
+
+    <!-- Item Types -->
+    <string name="item_type_videojuego">Videojuego</string>
+    <string name="item_type_consola">Consola</string>
+    <string name="item_type_control">Control</string>
+
+    <!-- Form Fields -->
+    <string name="nombrea">Nombre</string>
+    <string name="tipoa">Tipo</string>
+    <string name="plataformaa">Plataforma</string>
+    <string name="anio_lanzamientoa">Año de lanzamiento</string>
+    <string name="generoa">Género</string>
+    <string name="estado_fisicoa">Estado físico</string>
+    <string name="tipo_ediciona">Tipo de edición</string>
+    <string name="precio_compraa">Precio de compra</string>
+    <string name="valor_actuala">Valor actual</string>
+    <string name="completoa">Completo</string>
+    <string name="faltantesa">Faltantes</string>
+    <string name="danos_visiblesa">Daños visibles</string>
+    <string name="notasa">Notas</string>
+    <string name="guardara">Guardar</string>
+    <string name="eliminara">Eliminar</string>
+    <string name="nuevo_videojuegoa">Nuevo videojuego</string>
+    <string name="editar_videojuegoa">Editar videojuego</string>
+
+    <!-- Dialog Strings -->
+    <string name="select_item_type">Seleccionar tipo de artículo</string>
+    <string name="videojuego22">Videojuego</string>
+    <string name="consola_control22">Consola/Control</string>
+    <string name="item_added_successfully22">Artículo agregado exitosamente</string>
+    
+    <!-- Console Form -->
+    <string name="nueva_consola">Nueva Consola</string>
+    <string name="editar_consola">Editar Consola</string>
+    <string name="tipo3">Tipo</string>
+    <string name="modelo3">Modelo</string>
+    <string name="consola_agregada">Consola agregada correctamente</string>
+    <string name="error_agregar_consola">Error al agregar la consola</string>
+    <string name="consola_actualizada">Consola actualizada correctamente</string>
+    <string name="error_actualizar_consola">Error al actualizar la consola</string>
+    <string name="consola_eliminada">Consola eliminada correctamente</string>
+    <string name="error_eliminar_consola">Error al eliminar la consola</string>
+    <string name="tipo_de_edicion">Tipo de Edición</string>
+    <string name="agregar">agregarfrag</string>
+    <string name="que_deseas_agregar">que deseas agregar?</string>
+    <string name="videojuego">Videojuegos</string>
+    <string name="consola_control">consola o control</string>
+    <string name="informacion_general">Informacion General</string>
+    <string name="estado_de_la_coleccion">Estado de la coleccion</string>
+    <string name="valor">Valor</string>
+    <string name="articulo_completo">Articulo completo</string>
+    <string name="precio_de_compra">Precio de compra</string>
+    <string name="valor_actual_estimado">Valor actual estimado</string>
+    <string name="plataforma_desconocida">Plataforma desconocida</string>
+    <string name="no_hay_videojuegos">no_videogame</string>
+    <string name="add_game">agregar el game</string>
+    <string name="detalle_consola">detalles consola</string>
+    <string name="editar">editar</string>
+
+    <string name="confirmar_eliminar">Confirmar eliminación</string>
+    <string name="confirmar_eliminar_consola">¿Estás seguro de que quieres eliminar esta consola? Esta acción no se puede deshacer.</string>
+    <string name="eliminarC">Eliminar</string>
+    <string name="error_eliminar">No se pudo eliminar la consola Inténtalo de nuevo</string>
+    <string name="imagen">imagenFullscreen</string>
+    <string name="confirmar_eliminar_videojuego">confirmacion pa eliminar videojuego</string>
+    <string name="ano_lanzamiento">año de lanzamiento</string>
+    <string name="si">si</string>
+    <string name="no">no</string>
+    <string name="select_images">seleccione imagenes</string>
+    <string name="anio_de_lanzamiento">Año de lanzamiento</string>
+    <string name="buscar">Buscar</string>
+    <string name="agregar_articulo">Agregar articulo</string>
+    <string name="agregar_a">¿A que categoria deseas agregar?</string>
+    <string name="consola_o_control">Consolas/Controles</string>
+    <string name="filtrar">Filtrar</string>
+    <string name="funciona">Funciona</string>
+    <string name="cualquiera">Cualquiera</string>
+    <string name="limpiar">Limpiar</string>
+    <string name="aplicar">Aplicar</string>
+    <string name="no_coins">No hay monedas</string>
+    <string name="add_coin">Agregar moneda</string>
+    <string name="titulo">Titulo</string>
+    <string name="pais_origen">Pais de origen</string>
+    <string name="anio_acunacion">Año de acuñación</string>
+    <string name="denominacion">Denominación</string>
+    <string name="material">Material</string>
+    <string name="ceca">Ceca</string>
+    <string name="estado_conservacion">Estado de conservación</string>
+    <string name="valor_estimado">Valor estimado</string>
+    <string name="agregar_imagenes">Agregar imagenes</string>
+    <string name="menu_coins">Monedas</string>
+    <string name="add_coin2">Monedas</string>
+    <string name="imagen_moneda">Imagen de la moneda</string>
+    <string name="detalle_moneda">Detalles moneda</string>
+    <string name="ano_acunacion">Año de acuñación</string>
+    <string name="obligatorio">Obligatorio</string>
+    <string name="nueva_moneda">Nueva moneda</string>
+    <string name="editar_moneda">Editar moneda</string>
+    <string name="creado_ok">Moneda agregada correctamente</string>
+    <string name="error_crear">Error al crear</string>
+    <string name="actualizado_ok">Actualizado correctamente</string>
+    <string name="error_actualizar">Error al actualizar</string>
+    <string name="eliminado_ok">Eliminado correctamente</string>
+    <string name="confirmar_eliminar_moneda">¿Seguro que quieres eliminar el articulo?</string>
+    <string name="anio_desde">Año desde:</string>
+    <string name="anio_hasta">Hasta año:</string>
+    <string name="t_tulo">Título</string>
+    <string name="pa_s_de_origen">País de origen</string>
+    <string name="a_o_de_acu_aci_n">Año de acuñación</string>
+    <string name="denominaci_n">Denominación</string>
+    <string name="material_2">Material</string>
+    <string name="ceca_opcional">Ceca (opcional)</string>
+    <string name="estado_de_la_conservaci_n">Estado de la conservación</string>
+    <string name="valor_estimado2">Valor estimado</string>
+    <string name="notas2">Notas</string>
+    <string name="im_genes">Imágenes</string>
+    <string name="agregar_imagen2">Agregar imagen</string>
+    <string name="no_hay_videojuegos_en_tu_colecci_n">No hay videojuegos en tu colección</string>
+    <string name="usuario_ejemplo_com">usuario@ejemplo.com</string>
+    <string name="sis">Sí</string>
+    <string name="non">No</string>
+    <string name="bienvenido_a_appcolecci_n">¡Bienvenido a AppColección!</string>
+    <string name="organiza_y_gestiona_tus_colecciones_de_videojuegos_consolas_y_controles_de_manera_f_cil_y_eficiente">Organiza y gestiona tus colecciones de videojuegos, consolas y controles de manera fácil y eficiente.</string>
+    <string name="comenzar">Comenzar</string>
+    <string name="usa_el_bot_n_en_la_esquina_inferior_izquierda_para_agregar_nuevos_art_culos_a_tu_colecci_n">Usa el botón + en la esquina inferior izquierda para agregar nuevos artículos a tu colección.</string>
+    <string name="explorar">Explorar</string>
+    <string name="usa_el_men_lateral_para_ver_tus_colecciones_de_videojuegos_y_consolas">Usa el menú lateral para ver tus colecciones de videojuegos y consolas.</string>
+    <string name="valor_actual2">Valor actual</string>
+    <string name="estado_fisico3">Estado Fisico</string>
+    <string name="organiza_tus_colecciones">Organiza tus colecciones</string>
+    <string name="correo_electr_nico">Correo electrónico</string>
+    <string name="contrase_a">Contraseña</string>
+    <string name="iniciar_sesi_n">Iniciar Sesión</string>
+    <string name="olvidaste_tu_contrase_a">¿Olvidaste tu contraseña?</string>
+    <string name="no_tienes_cuenta_reg_strate">¿No tienes cuenta? Regístrate</string>
+    <string name="nombre_del_videojuego">Nombre del Videojuego</string>
+    <string name="nuevo">Nuevo</string>
+    <string name="t_tulo_de_la_moneda">Título de la moneda</string>
+    <string name="estado">Estado</string>
+    <string name="nombre_de_la_consola">Nombre de la consola</string>
+    <string name="tipo_de_consola">Tipo de consola</string>
+    <string name="a_adir_nuevo_art_culo">Añadir nuevo artículo</string>
+    <string name="bienvenido_a_stockify">Bienvenido a Stockify</string>
+</resources>

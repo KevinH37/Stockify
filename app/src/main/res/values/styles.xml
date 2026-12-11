@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Títulos dentro de tarjeta -->
+    <style name="AppColeccion.CardTitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">@color/primary_text</item>
+    </style>
+
+    <style name="ShapeAppearance.AppCornerLarge" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <!-- Cuerpo/descripcion dentro de tarjeta -->
+    <style name="AppColeccion.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/secondary_text</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+
+    <!-- Chip/label pequeñito (si luego lo ocupas) -->
+    <style name="AppColeccion.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textColor">@color/secondary_text</item>
+    </style>
+
+    <!-- Overlay para popups de toolbar (si lo usas en la Toolbar) -->
+    <style name="Theme.AppColeccion.PopupOverlay" parent="ThemeOverlay.Material3.Light" />
+    <style name="Theme.AppColeccion.AppBarOverlay" parent="ThemeOverlay.Material3.ActionBar" />
+
+</resources>

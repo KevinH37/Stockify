@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:background="@color/amber_600"
+        android:title="@string/detalle_consola"
+        app:navigationIcon="@drawable/ic_baseline_arrow_back_24"
+        android:elevation="4dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="?attr/actionBarSize"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/ivImagenPrincipal"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_placeholder"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/rounded_corner_shadow" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvImagenesDetalle"
+                android:layout_width="match_parent"
+                android:layout_height="96dp"
+                android:layout_marginBottom="12dp"
+                android:clipToPadding="false"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                android:orientation="horizontal"/>
+
+            <TextView
+                android:id="@+id/tvNombreDetalle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/amber_600"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:layout_marginBottom="8dp"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipEstadoDetalle"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/plataforma"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textAppearance="?attr/textAppearanceCaption"
+                android:textColor="@color/amber_600"
+                android:layout_marginTop="6dp"/>
+            <TextView
+                android:id="@+id/tvPlataformaDetalle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBody1"
+                android:textColor="@color/gray_500"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/ano_lanzamiento"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textAppearance="?attr/textAppearanceCaption"
+                android:textColor="@color/amber_600"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:id="@+id/tvAnioDetalle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBody1"
+                android:textColor="@color/gray_500"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/genero"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textAppearance="?attr/textAppearanceCaption"
+                android:textColor="@color/amber_600"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:id="@+id/tvGeneroDetalle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBody1"
+                android:textColor="@color/gray_500"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tipo_edicion"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textAppearance="?attr/textAppearanceCaption"
+                android:textColor="@color/amber_600"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:id="@+id/tvTipoEdicionDetalle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBody1"
+                android:textColor="@color/gray_500"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/precio_compra"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textAppearance="?attr/textAppearanceCaption"
+                android:textColor="@color/amber_600"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:id="@+id/tvPrecioCompraDetalle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBody1"
+                android:textColor="@color/gray_500"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/valor_actual"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textAppearance="?attr/textAppearanceCaption"
+                android:textColor="@color/amber_600"
+                android:layout_marginTop="6dp"/>
+            <TextView
+                android:id="@+id/tvValorActualDetalle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBody1"
+                android:textColor="@color/gray_500"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/faltantes"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textAppearance="?attr/textAppearanceCaption"
+                android:textColor="@color/amber_600"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:id="@+id/tvFaltantesDetalle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBody1"
+                android:textColor="@color/gray_500"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/danos_visibles"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textAppearance="?attr/textAppearanceCaption"
+                android:textColor="@color/amber_600"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:id="@+id/tvDanosDetalle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBody1"
+                android:textColor="@color/gray_500"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/estado_fisico"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textAppearance="?attr/textAppearanceCaption"
+                android:textColor="@color/amber_600"
+                android:layout_marginTop="6dp"/>
+            <TextView
+                android:id="@+id/tvEstadoFisicoDetalle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBody1"
+                android:textColor="@color/gray_500"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/funcionalidad"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textAppearance="?attr/textAppearanceCaption"
+                android:textColor="@color/amber_600"
+                android:layout_marginTop="6dp"/>
+            <TextView
+                android:id="@+id/tvFuncionalidadDetalle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBody1"
+                android:textColor="@color/gray_500"
+                android:layout_marginBottom="8dp"/>
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/notas"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textAppearance="?attr/textAppearanceCaption"
+                android:textColor="@color/amber_600"
+                android:layout_marginTop="6dp"/>
+            <TextView
+                android:id="@+id/tvNotasDetalle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBody1"
+                android:textColor="@color/gray_500"
+                android:layout_marginBottom="8dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="end">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnEditar"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/editar"
+                    android:layout_marginEnd="8dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnEliminar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/eliminar"
+                    android:backgroundTint="@color/red_500"
+                    android:textColor="@color/white"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

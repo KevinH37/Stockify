@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:background="@color/amber_600"
+        android:title="@string/detalle_moneda"
+        app:navigationIcon="@drawable/ic_baseline_arrow_back_24"
+        android:elevation="4dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="?attr/actionBarSize"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Imagen principal -->
+            <ImageView
+                android:id="@+id/ivImagenPrincipalMoneda"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_placeholder"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/rounded_corner_shadow" />
+
+            <!-- Carrusel de imágenes -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvImagenesDetalleMoneda"
+                android:layout_width="match_parent"
+                android:layout_height="96dp"
+                android:layout_marginBottom="12dp"
+                android:clipToPadding="false"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                android:orientation="horizontal"/>
+
+            <!-- Título -->
+            <TextView
+                android:id="@+id/tvTituloDetalleMoneda"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/amber_600"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Estado de conservación (chip) -->
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipEstadoConservacion"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- País de origen -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/pais_origen"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textAppearance="?attr/textAppearanceCaption"
+                android:textColor="@color/amber_600"
+                android:layout_marginTop="6dp"/>
+            <TextView
+                android:id="@+id/tvPaisDetalle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBody1"
+                android:textColor="@color/gray_500"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Año de acuñación -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/ano_acunacion"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textAppearance="?attr/textAppearanceCaption"
+                android:textColor="@color/amber_600"
+                android:layout_marginTop="6dp"/>
+            <TextView
+                android:id="@+id/tvAnioAcunacionDetalle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBody1"
+                android:textColor="@color/gray_500"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Denominación -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/denominacion"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textAppearance="?attr/textAppearanceCaption"
+                android:textColor="@color/amber_600"
+                android:layout_marginTop="6dp"/>
+            <TextView
+                android:id="@+id/tvDenominacionDetalle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBody1"
+                android:textColor="@color/gray_500"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Material -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/material"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textAppearance="?attr/textAppearanceCaption"
+                android:textColor="@color/amber_600"
+                android:layout_marginTop="6dp"/>
+            <TextView
+                android:id="@+id/tvMaterialDetalle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBody1"
+                android:textColor="@color/gray_500"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/estado_conservacion"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textAppearance="?attr/textAppearanceCaption"
+                android:textColor="@color/amber_600"
+                android:layout_marginTop="6dp"/>
+            <TextView
+                android:id="@+id/tvEstadoFisicoDetalle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBody1"
+                android:textColor="@color/gray_500"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Ceca (opcional) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/ceca"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textAppearance="?attr/textAppearanceCaption"
+                android:textColor="@color/amber_600"
+                android:layout_marginTop="6dp"/>
+            <TextView
+                android:id="@+id/tvCecaDetalle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBody1"
+                android:textColor="@color/gray_500"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Valor estimado -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/valor_estimado"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textAppearance="?attr/textAppearanceCaption"
+                android:textColor="@color/amber_600"
+                android:layout_marginTop="6dp"/>
+            <TextView
+                android:id="@+id/tvValorEstimadoDetalle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBody1"
+                android:textColor="@color/gray_500"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Notas -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/notas"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textAppearance="?attr/textAppearanceCaption"
+                android:textColor="@color/amber_600"
+                android:layout_marginTop="6dp"/>
+            <TextView
+                android:id="@+id/tvNotasDetalleMoneda"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceBody1"
+                android:textColor="@color/gray_500"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Botones -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="end">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnEditar"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/editar"
+                    android:layout_marginEnd="8dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnEliminar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/eliminar"
+                    android:backgroundTint="@color/red_500"
+                    android:textColor="@color/white"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
